@@ -66,8 +66,6 @@ Mission       : Building fast, private, zero-server AI & security-first software
 
 <div align="center">
   <img height="185" src="https://streak-stats.demolab.com/?user=shamimvaiya&theme=tokyonight&hide_border=true&background=0D1117&stroke=FF2E4C&ring=FF2E4C&fire=00FF9C&currStreakNum=00FF9C&sideNums=E6EDF3&currStreakLabel=FF2E4C&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shamimvaiya&bg_color=0D1117&color=00FF9C&line=FF2E4C&point=00FF9C&area=true&hide_border=true&custom_title=⚡%2030-Day%20Contribution%20Telemetry" alt="Activity Graph" />
 </div>
 
 ---
